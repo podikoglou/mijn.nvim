@@ -8,7 +8,6 @@ vim.pack.add({
 	"https://github.com/nvim-tree/nvim-web-devicons",
 
 	-- ui
-	"https://github.com/hiphish/rainbow-delimiters.nvim",
 	"https://github.com/nvim-tree/nvim-tree.lua",
 	"https://github.com/kepano/flexoki-neovim",
 	"https://github.com/catppuccin/nvim",

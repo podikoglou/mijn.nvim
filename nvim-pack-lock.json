@@ -132,10 +132,6 @@
       "rev": "119e8961014c9bfaf1487bf3c2a393d254f337e2",
       "src": "https://github.com/kevinhwang91/promise-async"
     },
-    "rainbow-delimiters.nvim": {
-      "rev": "e2858c43caafec291f915ef25fbed27bbe78abbd",
-      "src": "https://github.com/hiphish/rainbow-delimiters.nvim"
-    },
     "rustaceanvim": {
       "rev": "f85cfdbdb083ec734eb3f3d79d588dece6f2c82d",
       "src": "https://github.com/mrcjkb/rustaceanvim"
