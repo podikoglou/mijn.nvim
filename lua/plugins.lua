@@ -39,8 +39,6 @@ vim.pack.add({
 	"https://github.com/stevearc/conform.nvim",
 	"https://github.com/mfussenegger/nvim-lint",
 
-	"https://github.com/obsidian-nvim/obsidian.nvim",
-
 	-- completion
 	"https://github.com/nvim-mini/mini.completion",
 
@@ -69,4 +67,3 @@ require("config.mini_snippets")
 require("config.treesitter")
 require("config.lean4")
 require("config.ufo")
-require("config.obsidian")

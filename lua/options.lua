@@ -40,8 +40,6 @@ map("n", "<leader>fw", function()
 	require("fff").live_grep()
 end, { desc = "FFFind files" })
 
-map("n", "<leader>fb", "<cmd>Obsidian search<CR>")
-
 -- commenting
 map("n", "<leader>/", "gcc", { remap = true })
 map("v", "<leader>/", "gc", { remap = true })
